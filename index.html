@@ -407,5 +407,7 @@
   }catch(e){}
 })();
 </script>
+<!-- Scheda Microclima (privata e cifrata): il collegamento compare solo sui dispositivi dove è già stata inserita la frase segreta in microclima/ -->
+<script>(function(){try{if(!localStorage.getItem('mc_frase'))return}catch(e){return}var a=document.createElement('a');a.href='microclima/';a.textContent='Microclima di casa';a.style.cssText='position:fixed;right:12px;bottom:12px;padding:10px 14px;border-radius:20px;background:#1f6feb;color:#fff;font:600 14px -apple-system,system-ui,sans-serif;text-decoration:none;z-index:99';document.body.appendChild(a)})();</script>
 </body>
 </html>
