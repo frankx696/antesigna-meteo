@@ -235,7 +235,7 @@
     return crypto.subtle.digest("SHA-256", new TextEncoder().encode(c)).then(function(h){ id = esadecimale(h).slice(0, 32); salva("codice", c); salva("id", id); return id; });
   }
 
-  function elenco(){ var e = leggi("elenco"); return Array.isArray(e) ? e : []; }
+  function elenco(){ var e = leggi("elenco"); return Array.isArray(e) ? e.slice(-1) : []; }   // solo l'ultima domanda
 
   function esito(tipo, testo){ var e = $("dq-esito"); e.className = tipo; e.textContent = testo; }
   function conta(){ $("dq-conta").textContent = $("dq-testo").value.length + "/" + MAX; }
@@ -256,7 +256,7 @@
       return fetch(MODULO, {method: "POST", mode: "no-cors", body: corpo});
     }).then(function(){
       var sc = scadenza(adesso), e = elenco();
-      e.push({c: codice, d: t, a: adesso, s: sc, st: "attesa"}); while(e.length > TENUTE) e.shift();
+      e = [{c: codice, d: t, a: adesso, s: sc, st: "attesa"}];   // si tiene solo l'ultima domanda: le precedenti si cancellano (Franco, 02/12)
       salva("elenco", e); c.n += 1; salva("conta", c);
       $("dq-testo").value = ""; conta();
       esito("ok", "Domanda ricevuta. La risposta arriverà " + frase(sc, adesso) + ".");
