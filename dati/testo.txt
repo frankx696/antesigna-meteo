@@ -1,35 +1,35 @@
-Settimana con pioggia sabato, domenica, martedì (11 mm in tutta la settimana); minime fra -1° e 4°, massime fra 6° e 10°. La seconda settimana ha una probabilità media di reggere del 65 %: discretamente affidabile.
+Settimana con pioggia domenica (4 mm in tutta la settimana); minime fra -2° e 4°, massime fra 6° e 11°. La seconda settimana ha una probabilità media di reggere del 62 %: discretamente affidabile.
 
-Sabato 19/12: pioggia debole, 3°/7°, pioggia 5,1 mm (89 %), sole 2 h · probabilità che regga 85 %
-Domenica 20/12: pioggia debole e schiarite, 2°/8°, pioggia 1,5 mm (81 %), sole 7 h · probabilità che regga 78 %
-Lunedì 21/12: nebbia al mattino, poi sole, 2°/10°, asciutto, sole 8 h · probabilità che regga 75 %
-Martedì 22/12: pioggia debole, 2°/6°, pioggia 4,8 mm (57 %), sole 0 h · probabilità che regga 62 %
-Mercoledì 23/12: nuvoloso, 4°/10°, asciutto, sole 3 h · probabilità che regga 69 %
-Giovedì 24/12: poco nuvoloso, 2°/10°, asciutto, sole 7 h · probabilità che regga 74 %
-Venerdì 25/12: poco nuvoloso, -1°/8°, asciutto, sole 8 h · probabilità che regga 72 %
-Sabato 26/12: sereno, -1°/8°, asciutto, sole 8 h · probabilità che regga 71 %
-Domenica 27/12: sereno, -1°/7°, asciutto, sole 8 h · probabilità che regga 71 %
-Lunedì 28/12: sereno, -2°/8°, asciutto, sole 8 h · probabilità che regga 75 %
-Martedì 29/12: sereno, 0°/6°, asciutto, sole 8 h · probabilità che regga 69 %
-Mercoledì 30/12: nebbia, poi schiarite, -1°/5°, asciutto, sole 5 h · probabilità che regga 64 %
-Giovedì 31/12: neve debole, -2°/3°, pioggia 1,6 mm (29 %), sole 0 h · probabilità che regga 58 %
-Venerdì 01/01: neve debole e schiarite, -2°/2°, pioggia 0,2 mm (41 %), sole 7 h · probabilità che regga 50 %
-Sabato 02/01: nebbia al mattino, poi sole, -2°/6°, asciutto, sole 8 h · probabilità che regga 58 %
+Domenica 20/12: pioggia debole e schiarite, 4°/8°, pioggia 2,5 mm (81 %), sole 7 h · probabilità che regga 82 %
+Lunedì 21/12: pioggia debole e schiarite, 2°/10°, pioggia 0,3 mm (34 %), sole 7 h · probabilità che regga 68 %
+Martedì 22/12: pioggia debole, 1°/6°, pioggia 0,9 mm (35 %), sole 0 h · probabilità che regga 65 %
+Mercoledì 23/12: nebbia al mattino, poi sole, 2°/9°, asciutto, sole 7 h · probabilità che regga 73 %
+Giovedì 24/12: poco nuvoloso, 0°/11°, asciutto, sole 7 h · probabilità che regga 75 %
+Venerdì 25/12: nebbia al mattino, poi sole, -2°/9°, asciutto, sole 7 h · probabilità che regga 71 %
+Sabato 26/12: poco nuvoloso, 1°/11°, asciutto, sole 8 h · probabilità che regga 75 %
+Domenica 27/12: nebbia, poi schiarite, -1°/5°, asciutto, sole 2 h · probabilità che regga 70 %
+Lunedì 28/12: nebbia al mattino, poi sole, -1°/7°, asciutto, sole 8 h · probabilità che regga 70 %
+Martedì 29/12: sereno, -1°/7°, asciutto, sole 8 h · probabilità che regga 82 %
+Mercoledì 30/12: sereno, -1°/6°, asciutto, sole 8 h · probabilità che regga 64 %
+Giovedì 31/12: nebbia al mattino, poi sole, -2°/6°, pioggia incerta (43 %), quantità trascurabile, sole 8 h · probabilità che regga 50 %
+Venerdì 01/01: parz. nuvoloso, -1°/4°, pioggia incerta (35 %), quantità trascurabile, sole 5 h · probabilità che regga 54 %
+Sabato 02/01: rovesci di neve e schiarite, -3°/4°, pioggia 2,0 mm (47 %), sole 8 h · probabilità che regga 48 %
+Domenica 03/01: rovesci di neve e schiarite, -1°/9°, pioggia 1,0 mm (0 %), sole 8 h · probabilità che regga 58 %
 
-Gelo (minima della notte, dalle 18 del giorno prima alle 12 del giorno indicato): Venerdì 25/12: minima della notte -0,5° alle 05, 4 ore sotto zero, gelo lieve, mattino variabile; Sabato 26/12: minima della notte 0,0° alle 05, 1 ore sotto zero, gelo lieve, mattino variabile; Domenica 27/12: minima della notte -1,9° alle 05, 10 ore sotto zero, gelo moderato, mattino variabile; Lunedì 28/12: minima della notte -2,3° alle 05, 11 ore sotto zero, gelo forte, mattino variabile; Martedì 29/12: minima della notte -0,7° alle 04, 7 ore sotto zero, gelo lieve, mattino variabile; Mercoledì 30/12: minima della notte 0,6° alle 21, 0 ore sotto zero, senza gelo, mattino coperto; Giovedì 31/12: minima della notte -1,5° alle 05, 10 ore sotto zero, gelo moderato, mattino coperto; Venerdì 01/01: minima della notte -0,6° alle 05, 6 ore sotto zero, gelo lieve, mattino variabile; Sabato 02/01: minima della notte -2,6° alle 05, 15 ore sotto zero, gelo forte, mattino variabile. Freddo continuativo: 5 notti di fila sotto 0 °C da ven 25/12 a mar 29/12; 3 notti di fila sotto 0 °C da gio 31/12 a sab 02/01. Probabilità di 3 notti di fila sotto −2 °C: 33%, sotto −5 °C: 0%. Sole: nessun periodo di giorni bui consecutivi (probabilità di 3 giorni bui di fila: 6%).
+Gelo (minima della notte, dalle 18 del giorno prima alle 12 del giorno indicato): Martedì 22/12: minima della notte 1,4° alle 06, 0 ore sotto zero, senza gelo, mattino coperto; Giovedì 24/12: minima della notte 0,3° alle 06, 0 ore sotto zero, senza gelo, mattino variabile; Venerdì 25/12: minima della notte -1,5° alle 06, 8 ore sotto zero, gelo moderato, mattino variabile; Sabato 26/12: minima della notte 0,7° alle 06, 0 ore sotto zero, senza gelo, mattino variabile; Domenica 27/12: minima della notte -0,1° alle 05, 3 ore sotto zero, gelo lieve, mattino coperto; Lunedì 28/12: minima della notte -2,0° alle 05, 10 ore sotto zero, gelo moderato, mattino variabile; Martedì 29/12: minima della notte -1,1° alle 04, 9 ore sotto zero, gelo moderato, mattino variabile; Mercoledì 30/12: minima della notte -0,5° alle 05, 4 ore sotto zero, gelo lieve, mattino variabile; Giovedì 31/12: minima della notte -1,6° alle 05, 10 ore sotto zero, gelo moderato, mattino variabile; Venerdì 01/01: minima della notte -0,1° alle 05, 2 ore sotto zero, gelo lieve, mattino variabile; Sabato 02/01: minima della notte -2,3° alle 05, 13 ore sotto zero, gelo forte, mattino variabile; Domenica 03/01: minima della notte -1,2° alle 06, 7 ore sotto zero, gelo moderato, mattino variabile. Freddo continuativo: 8 notti di fila sotto 0 °C da dom 27/12 a dom 03/01. Probabilità di 3 notti di fila sotto −2 °C: 29%, sotto −5 °C: 0%. Sole: nessun periodo di giorni bui consecutivi (probabilità di 3 giorni bui di fila: 8%).
 
-Rispetto a ieri: minime in calo, massime in lieve calo (variazione media delle minime -1,6 °C, delle massime -0,9 °C); parte della variazione delle minime (in media -0,1 °C sui giorni in comune) dipende dal cambio della correzione applicata, non dai modelli; pioggia complessiva in diminuzione (-37,5 mm sui giorni in comune); verdetto piove/non piove cambiato in dom 20/12 (ora piove), gio 24/12 (ora asciutto), mer 30/12 (ora asciutto), ven 01/01 (ora asciutto); rischio di gelo in aumento (variazione più grande +78 punti percentuali); affidabilità media stabile (variazione media +1,6 punti percentuali).
+Rispetto a ieri: minime praticamente invariate, massime in lieve rialzo (variazione media delle minime -0,1 °C, delle massime +0,4 °C); parte della variazione delle minime (in media -0,2 °C sui giorni in comune) dipende dal cambio della correzione applicata, non dai modelli; pioggia complessiva in diminuzione (-2,4 mm sui giorni in comune); verdetto piove/non piove cambiato in mar 22/12 (ora asciutto), gio 31/12 (ora asciutto), sab 02/01 (ora piove); rischio di gelo in aumento (variazione più grande +43 punti percentuali); affidabilità media stabile (variazione media +0,1 punti percentuali).
 
-Clima: Prima settimana: minime più calde di 2,7 °C e massime più calde di 0,1 °C rispetto alla media 2016–2025 dello stesso periodo; pioggia prevista 11 mm contro 4 mm, valore mediano degli ultimi dieci anni nella stessa settimana. Dall'ottavo al 15° giorno: minime più fredde di 0,4 °C, massime più fredde di 2,6 °C; pioggia prevista 2 mm contro 1 mm, valore mediano degli ultimi dieci anni negli stessi 8 giorni. In questo periodo dell'anno, negli ultimi dieci anni, la minima è scesa sotto zero nel 66% delle notti.
+Clima: Prima settimana: minime più calde di 1,9 °C e massime più calde di 0,5 °C rispetto alla media 2016–2025 dello stesso periodo; pioggia prevista 4 mm contro 1 mm, valore mediano degli ultimi dieci anni nella stessa settimana. Dall'ottavo al 15° giorno: minime più fredde di 0,2 °C, massime più fredde di 2,2 °C; pioggia prevista 3 mm contro 2 mm, valore mediano degli ultimi dieci anni negli stessi 8 giorni. In questo periodo dell'anno, negli ultimi dieci anni, la minima è scesa sotto zero nel 67% delle notti.
 
-Oltre i 15 giorni (modello esteso ECMWF): settimana 04/01–10/01 più calda del normale (+2,0 °C); settimana 11/01–17/01 più calda del normale (+1,8 °C); settimana 18/01–24/01 più calda del normale (+1,7 °C); settimana 25/01–31/01 più calda del normale (+1,7 °C)
+Oltre i 15 giorni (modello esteso ECMWF): settimana 04/01–10/01 più calda del normale (+1,7 °C); settimana 11/01–17/01 più calda del normale (+1,5 °C); settimana 18/01–24/01 più calda del normale (+1,5 °C); settimana 25/01–31/01 più calda del normale (+1,2 °C)
 
 Da tenere d'occhio:
-Domenica 20/12: minima 2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Lunedì 21/12: minima 2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Martedì 22/12: minima 2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Venerdì 25/12: minima -1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Gelo da venerdì 25/12 a martedì 29/12: 5 notti di fila sotto zero; la più fredda è la notte fra domenica 27/12 e lunedì 28/12, minima della notte -2,3°; probabilità (51 scenari ECMWF) di almeno 3 notti di fila sotto −2 °C entro i 15 giorni: 33 % — seconda settimana: affidabilità media 65 %
-Gelo da giovedì 31/12 a sabato 02/01: 3 notti di fila sotto zero; la più fredda è la notte fra venerdì 01/01 e sabato 02/01, minima della notte -2,6°; probabilità (51 scenari ECMWF) di almeno 3 notti di fila sotto −2 °C entro i 15 giorni: 33 % — seconda settimana: affidabilità media 65 %
+Martedì 22/12: minima 1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Mercoledì 23/12: minima 2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Giovedì 24/12: minima 0° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Venerdì 25/12: minima -2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Sabato 26/12: minima 1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Gelo da domenica 27/12 a domenica 03/01: 8 notti di fila sotto zero; la più fredda è la notte fra venerdì 01/01 e sabato 02/01, minima della notte -2,3°; probabilità (51 scenari ECMWF) di almeno 3 notti di fila sotto −2 °C entro i 15 giorni: 29 % — seconda settimana: affidabilità media 62 %
 
-Com'è andata — Previsione emessa sabato 12/12/2026, verificata su 5 giorni: minime: errore medio assoluto 1,2 °C, bias +0,9 °C (troppo calde), entro ±2 °C in 4 giorni su 5 (80 %); massime: errore medio assoluto 1,2 °C, bias -0,2 °C (troppo fredde), entro ±2 °C in 5 giorni su 5 (100 %); pioggia sì/no indovinata in 5 giorni su 5 (100 %). Affidabilità dichiarata in media 79 %; è andata bene (minima e massima entro ±2 °C e pioggia sì/no giusta) in 4 giorni su 5 (80 %).
+Com'è andata — Previsione emessa domenica 13/12/2026, verificata su 5 giorni: minime: errore medio assoluto 1,1 °C, bias +1,1 °C (troppo calde), entro ±2 °C in 4 giorni su 5 (80 %); massime: errore medio assoluto 0,8 °C, bias -0,5 °C (troppo fredde), entro ±2 °C in 5 giorni su 5 (100 %); pioggia sì/no indovinata in 5 giorni su 5 (100 %). Affidabilità dichiarata in media 81 %; è andata bene (minima e massima entro ±2 °C e pioggia sì/no giusta) in 4 giorni su 5 (80 %).
