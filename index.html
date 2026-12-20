@@ -215,10 +215,12 @@
   }
   function domaniDi(g){ var d = new Date(g + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); }
   // scadenza della risposta: {g: giorno, h: "HH:MM"}
+  // con la chiave di programmazione la risposta puo' arrivare dal compito del Mac (11:07 e 16:07): si promette l'orario piu' tardo
+  var CONTROLLI_PROG = [["11:04", "11:40"], ["16:04", "16:40"]];
   function scadenza(adesso){
-    var g = adesso.slice(0, 10), h = adesso.slice(11);
-    for(var i = 0; i < CONTROLLI.length; i++) if(h < CONTROLLI[i][0]) return {g: g, h: CONTROLLI[i][1]};
-    return {g: domaniDi(g), h: CONTROLLI[0][1]};
+    var g = adesso.slice(0, 10), h = adesso.slice(11), C = leggi("prog") ? CONTROLLI_PROG : CONTROLLI;
+    for(var i = 0; i < C.length; i++) if(h < C[i][0]) return {g: g, h: C[i][1]};
+    return {g: domaniDi(g), h: C[0][1]};
   }
   function frase(sc, adesso){
     var g = adesso.slice(0, 10);
@@ -235,6 +237,16 @@
     return crypto.subtle.digest("SHA-256", new TextEncoder().encode(c)).then(function(h){ id = esadecimale(h).slice(0, 32); salva("codice", c); salva("id", id); return id; });
   }
 
+  // firma dei messaggi di programmazione: HMAC-SHA256(chiave, codice + a capo + testo), primi 20 esadecimali, in coda come « #P…»
+  function firma(codice, t){
+    var k = leggi("prog");
+    if(!k || !(window.crypto && crypto.subtle)) return Promise.resolve(t);
+    var enc = new TextEncoder();
+    return crypto.subtle.importKey("raw", enc.encode(k), {name: "HMAC", hash: "SHA-256"}, false, ["sign"])
+      .then(function(chiave){ return crypto.subtle.sign("HMAC", chiave, enc.encode(codice + "\n" + t)); })
+      .then(function(sig){ return t + " #P" + esadecimale(sig).slice(0, 20); })
+      .catch(function(){ return t; });
+  }
   function elenco(){ var e = leggi("elenco"); return Array.isArray(e) ? e.slice(-1) : []; }   // solo l'ultima domanda
 
   function esito(tipo, testo){ var e = $("dq-esito"); e.className = tipo; e.textContent = testo; }
@@ -242,6 +254,9 @@
 
   function invia(){
     var t = $("dq-testo").value.replace(/\s+/g, " ").trim(), adesso = roma(), oggi = adesso.slice(0, 10);
+    // chiave di programmazione (solo il telefono di Franco): si scrive una volta «chiave programmazione: xxxx-xxxx-xxxx»
+    var mk = t.match(/^chiave programmazione\s*:?\s*([a-z0-9-]{10,40})$/i);
+    if(mk){ salva("prog", mk[1].toLowerCase()); $("dq-testo").value = ""; conta(); esito("ok", "Chiave salvata su questo telefono: i tuoi messaggi di programmazione verranno riconosciuti."); return; }
     if(t.length < MIN){ esito("no", "La domanda è troppo corta: scrivi almeno " + MIN + " caratteri."); return; }
     if(t.length > MAX){ esito("no", "La domanda è troppo lunga: al massimo " + MAX + " caratteri."); return; }
     var c = leggi("conta"); if(!c || c.g !== oggi) c = {g: oggi, n: 0};
@@ -251,7 +266,9 @@
     var n = Date.now().toString(36), codice;
     identita().then(function(id){
       codice = id + "-" + n;
-      var corpo = new URLSearchParams(); corpo.append(CAMPO_CODICE, codice); corpo.append(CAMPO_DOMANDA, t);
+      return firma(codice, t);
+    }).then(function(dom){
+      var corpo = new URLSearchParams(); corpo.append(CAMPO_CODICE, codice); corpo.append(CAMPO_DOMANDA, dom);
       // il modulo Google non permette di leggere la sua risposta (no-cors): se la rete ha portato la richiesta, la promessa si risolve
       return fetch(MODULO, {method: "POST", mode: "no-cors", body: corpo});
     }).then(function(){
