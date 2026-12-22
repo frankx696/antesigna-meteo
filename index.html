@@ -35,6 +35,7 @@
   #dq-conta{flex:1;font-size:12px;color:#8b949e}
   #dq-invia{appearance:none;-webkit-appearance:none;border:1px solid #1f3a57;background:#13263a;color:#fff;font:600 15px/1 inherit;font-family:inherit;height:42px;min-width:96px;padding:0 18px;border-radius:10px}
   #dq-invia:disabled{color:#6b7785}
+  #vecchia{display:none;margin:10px 16px 0 16px;padding:10px 12px;border-radius:10px;background:#3a2a12;color:#ffd166;font-size:13px;line-height:1.4}
   #dq-esito{display:none;margin-top:10px;padding:9px 11px;border-radius:10px;font-size:14px;line-height:1.4}
   #dq-esito.ok{display:block;background:#13263a;color:#cfe6ff}
   #dq-esito.no{display:block;background:#3a2a12;color:#ffd166}
@@ -63,7 +64,7 @@
   <button id="inv" aria-label="Invia a un amico">↗</button>
   <button id="agg" aria-label="Aggiorna"><span id="frec">↻</span></button>
 </div>
-<div id="contenuto"><div id="avviso"></div><div id="pagina"></div>
+<div id="contenuto"><div id="avviso"></div><div id="vecchia" role="status"></div><div id="pagina"></div>
 <div id="domande">
   <h2>Fai una domanda</h2>
   <p class="dq-sotto">Una domanda sul tempo a Via Fasella: per esempio «Domenica fra le 10 e le 13 piove?».</p>
@@ -99,9 +100,21 @@
     // le barre di pulsanti scritte dentro la pagina WordPress qui sono doppie: le tolgo (ci sono quelle fisse in alto)
     Array.prototype.forEach.call(p.querySelectorAll('a[href*="?agg="]'), function(a){ if(a.parentNode && a.parentNode.parentNode) a.parentNode.parentNode.removeChild(a.parentNode); });
     var inv = p.querySelector("#invia"); if(inv && inv.parentNode) inv.parentNode.removeChild(inv);
-    testiAMano(p, dati);
+    testiAMano(p, dati); etaPrevisione(dati);
     $("quando").textContent = "di " + giorno(dati.mod) + " " + ora(dati.mod) + " · letta " + ora(dati.letto);
     if(ancora){ var el = document.getElementById(ancora); if(el){ if(el.tagName === "DETAILS") el.open = true; setTimeout(function(){ window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - 70); }, 60); return; } }
+  }
+
+  // se il calcolo di stamattina non e' arrivato lo si dice: mai mostrare una previsione vecchia come se fosse di oggi
+  function dataRoma(){ try{ return new Intl.DateTimeFormat("en-CA", {timeZone: "Europe/Rome", year: "numeric", month: "2-digit", day: "2-digit"}).format(new Date()); }catch(e){ return ""; } }
+  function etaPrevisione(dati){
+    var v = $("vecchia"), oggi = dataRoma(), em = dati && dati.emessa; v.style.display = "none";
+    var adesso = new Date(), h = adesso.getHours() * 60 + adesso.getMinutes();
+    if(!em || !/^\d{4}-\d\d-\d\d$/.test(oggi) || em >= oggi) return;
+    var n = Math.round((Date.parse(oggi + "T12:00:00Z") - Date.parse(em + "T12:00:00Z")) / 864e5);
+    if(n === 1 && h < 7 * 60 + 45) return;      // di notte e all'alba quella di ieri e' normale
+    v.textContent = "Attenzione: questa previsione è " + (n === 1 ? "di ieri" : "di " + n + " giorni fa") + " (" + em.slice(8, 10) + "/" + em.slice(5, 7) + "). Quella di oggi non è ancora arrivata: comparirà qui appena pronta.";
+    v.style.display = "block";
   }
 
   // testi scritti a mano: valgono solo se portano la stessa data della previsione mostrata
@@ -127,7 +140,7 @@
         if(ris[0].length < 5000) throw new Error("pagina incompleta");
         var cambiata = !c || c.mod !== dati.mod || (c.testi || "") !== (dati.testi || "");
         salva(v, dati); ultimo[v] = Date.now(); $("avviso").style.display = "none";
-        if(vista === v || !c){ vista = v; if(cambiata || !c || opz.forza){ var y = window.pageYOffset; mostra(v, dati, opz.ancora); if(!opz.ancora && c && !opz.inalto) window.scrollTo(0, y); } else { $("quando").textContent = "di " + giorno(dati.mod) + " " + ora(dati.mod) + " · letta " + ora(dati.letto); } }
+        if(vista === v || !c){ vista = v; etaPrevisione(dati); if(cambiata || !c || opz.forza){ var y = window.pageYOffset; mostra(v, dati, opz.ancora); if(!opz.ancora && c && !opz.inalto) window.scrollTo(0, y); } else { $("quando").textContent = "di " + giorno(dati.mod) + " " + ora(dati.mod) + " · letta " + ora(dati.letto); } }
       })
       .catch(function(e){
         var a = $("avviso"); a.style.display = "block";
@@ -169,8 +182,21 @@
   });
   $("agg").addEventListener("click", function(){ carica(vista, {subito: false}); });
 
+  // l'iPhone tiene in memoria anche per giorni la versione vecchia dell'applicazione: se in linea ce n'e' una nuova la si ricarica (una volta sola)
+  var VERSIONE = "2026-12-22";
+  function seNuova(){
+    if(document.visibilityState !== "visible") return;
+    fetch("versione.txt?_=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.ok ? r.text() : ""; }).then(function(t){
+      t = t.trim(); if(!/^[0-9a-z-]{8,20}$/.test(t) || t === VERSIONE) return;
+      if(leggi("versione_provata") === t || ($("dq-testo") && $("dq-testo").value)) return;
+      salva("versione_provata", t); if(leggi("versione_provata") !== t) return;   // senza memoria si rischierebbe di ricaricare all'infinito
+      location.replace(location.pathname + "?v=" + t + location.hash);
+    }).catch(function(){});
+  }
   function seVecchio(){ if(document.visibilityState === "visible" && (!ultimo[vista] || Date.now() - ultimo[vista] > VECCHIO_MS)) carica(vista, {silenzioso: true}); }
   document.addEventListener("visibilitychange", seVecchio);
+  document.addEventListener("visibilitychange", seNuova);
+  setTimeout(seNuova, 3000);
   window.addEventListener("pageshow", seVecchio);
   window.addEventListener("focus", seVecchio);
   window.addEventListener("online", seVecchio);
@@ -191,6 +217,7 @@
   var MODULO = "https://docs.google.com/forms/d/e/1FAIpQLSdYbkcGYdFNC2cRx9AoShaGXd0zzz64jLdPxkM3lwl77TakHA/formResponse";
   var CAMPO_CODICE = "entry.452472786", CAMPO_DOMANDA = "entry.42787642";
   var RISPOSTE = "https://public-api.wordpress.com/wp/v2/sites/sentinellabollettino.wordpress.com/pages?slug=antesigna-risposte&_fields=content&_=";
+  var AUTOMATICHE = "dati/risposte-auto.json?_=";   // risposte di riserva scritte da un programma quando Claude non risponde in tempo
   var MIN = 5, MAX = 300, AL_GIORNO = 5, TENUTE = 5, OGNI_MS = 2 * 60 * 1000;
   // controlli quotidiani (ora italiana): il compito parte alle 6:52, 10:22, 15:22 e risponde entro 07:10, 10:40, 15:40;
   // una domanda inviata meno di 3 minuti prima della partenza passa al controllo dopo
@@ -296,20 +323,26 @@
   }
   var ultimoControllo = 0, inCorso = false;
   function controlla(forza){
-    var e = elenco(), attese = e.filter(function(x){ return x.st === "attesa"; });
+    var e = elenco(), attese = e.filter(function(x){ return x.st === "attesa" || (x.r && x.r.auto); });
     if(!attese.length || inCorso || document.visibilityState === "hidden") return;
     if(!forza && Date.now() - ultimoControllo < OGNI_MS) return;
     inCorso = true; ultimoControllo = Date.now();
-    fetch(RISPOSTE + Date.now(), {cache: "no-store"}).then(function(r){ if(!r.ok) throw new Error("risposta " + r.status); return r.json(); })
-      .then(function(a){
-        var html = a && a[0] && a[0].content ? a[0].content.rendered : ""; if(!html) return;
-        var doc = new DOMParser().parseFromString(html, "text/html"), cambiato = false, e2 = elenco();
+    var a1 = fetch(RISPOSTE + Date.now(), {cache: "no-store"}).then(function(r){ if(!r.ok) throw new Error("risposta " + r.status); return r.json(); })
+      .then(function(a){ return a && a[0] && a[0].content ? a[0].content.rendered : ""; }).catch(function(){ return ""; });
+    var a2 = fetch(AUTOMATICHE + Date.now(), {cache: "no-store"}).then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(j){ return (j && j.risposte) || {}; }).catch(function(){ return {}; });
+    Promise.all([a1, a2]).then(function(ris){
+        var doc = new DOMParser().parseFromString(ris[0], "text/html"), auto = ris[1], cambiato = false, e2 = elenco();
         e2.forEach(function(x){
-          if(x.st !== "attesa") return;
-          var b = doc.getElementById("r-" + x.c); if(!b) return;
-          var p = b.querySelector("p"), t = p ? p.textContent : b.textContent;
-          try{ x.r = decodifica(t); x.st = "risposta"; }catch(err){ x.st = "illeggibile"; }
-          cambiato = true;
+          if(x.st !== "attesa" && !(x.r && x.r.auto)) return;
+          var b = doc.getElementById("r-" + x.c);
+          if(b){
+            var p = b.querySelector("p"), t = p ? p.textContent : b.textContent;
+            try{ x.r = decodifica(t); x.st = "risposta"; cambiato = true; }catch(err){ if(x.st === "attesa"){ x.st = "illeggibile"; cambiato = true; } }
+          } else if(x.st === "attesa"){
+            var q = Object.prototype.hasOwnProperty.call(auto, x.c) ? auto[x.c] : null;
+            if(q && Array.isArray(q.testo)){ x.r = q; x.r.auto = true; x.st = "risposta"; cambiato = true; }
+          }
         });
         if(cambiato){ salva("elenco", e2); disegna(); }
       })
