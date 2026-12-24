@@ -1,0 +1,48 @@
+Meteo Via Fasella — lungo termine, 24 dicembre 2026
+
+Le settimane dalla terza alla quinta (dal 11/01 al 31/01) sono tutte probabilmente più calde del normale: scarto della temperatura fra +1,8° e +2,2°. Per la pioggia più del normale nella settimana 3. A questa distanza il modello indica una tendenza, non il tempo dei singoli giorni. Per dicembre la stima corretta con il passato è 3,7° (fascia 2,2°…5,1°), contro 3,4° attesi quest'anno dal solo clima: nei 24 anni di prova questo metodo ha battuto il clima. Per gli altri mesi la stima migliore è il clima atteso quest'anno: gennaio 2,9°; febbraio 4,6°; marzo 8,6°; aprile 12,4°; maggio 16,7°; giugno 21,2°. Finora la previsione settimanale della temperatura è stata migliore del clima in 1 caso su 5: troppo pochi casi per un giudizio.
+
+Il tempo raccontato
+
+Le prossime settimane. Il modello esteso europeo, aggiornato ogni giorno con 51 scenari (corsa che arriva fino al 06/02), vede la settimana 1 (dal 28/12) più calda della media (4,1 °C, clima 2,1, scarto +2,0) e più piovosa (15 mm, clima 4); la settimana 2 (dal 04/01) più calda della media (4,8 °C, clima 2,0, scarto +2,8) e più piovosa (10 mm, clima 3); la settimana 3 (dal 11/01) più calda della media (3,9 °C, clima 1,7, scarto +2,2) e più piovosa (9 mm, clima 3); la settimana 4 (dal 18/01) più calda della media (3,4 °C, clima 1,6, scarto +1,8) e nella norma (6 mm, clima 3); la settimana 5 (dal 25/01) più calda della media (4,0 °C, clima 2,1, scarto +1,9) e nella norma (8 mm, clima 9). Queste settimane non sono tarate sul passato: lo scarto dal clima è quello che il modello dichiara rispetto alle proprie ri-previsioni, applicato al clima reale del punto sugli stessi anni; la larghezza della fascia è quella dei suoi scenari, che a 3–6 settimane tende a essere un po' troppo stretta, per cui nessuna classe scende sotto il 5 %.
+Il mese in corso, dicembre 2026. La previsione tarata dà una temperatura media di 3,7 °C (fascia 10–90 %: 2,2…5,1). Il confronto giusto è con il clima atteso per quest'anno, 3,4 °C, cioè la media del mese portata al 2026 con il riscaldamento osservato (+0,60 °C per decennio; sugli anni 1993–2016 della taratura la stessa base vale 3,5 °C): lo scarto è +0,2 °C. Rispetto alla vecchia media 1991–2020 (2,2 °C) la differenza è +1,5 °C, ma gran parte di questa è il riscaldamento, non il modello. Il modello dichiarava uno scarto di +0,9 °C rispetto alla propria storia: di questi, +0,5 °C sono il riscaldamento che il modello stesso prevede ogni anno; del resto (+0,4 °C) il passato insegna a tenerne una frazione 0,55, perché nei 24 anni il legame fra ciò che il modello diceva e ciò che è successo è stato forte (correlazione 0,66): ne resta +0,2 °C. Probabilità terzo freddo/centrale/caldo: 5/15/80 %, di cui la sola tendenza darebbe già 9/21/70 %. Pioggia: 47 mm (fascia 9…115) contro 60 mm attesi dalla taratura e 57 mm di mediana del clima; probabilità terzo secco/centrale/piovoso 40/28/32 %. Nei 24 anni 1993–2016, per dicembre, questa previsione tarata ha sbagliato il 22 % in meno del clima con tendenza, ma il risultato plausibile va dal 4 % in meno al 38 % in meno: un guadagno dimostrato. Per dicembre è un segnale debole, da prendere con cautela.
+I mesi successivi. Per questa corsa la taratura sui 24 anni 1993–2016 ha misurato, per i mesi oltre il primo, un guadagno del modello sul clima compreso fra -3 % e +0 %: mai migliore del clima in modo dimostrato, lievemente peggiore in 1 caso su 5. La stima migliore per gennaio, febbraio, marzo, aprile, maggio, giugno è quindi il clima atteso per quest'anno (media del mese più riscaldamento: gennaio 2,9 °C; febbraio 4,6 °C; marzo 8,6 °C; aprile 12,4 °C; maggio 16,7 °C; giugno 21,2 °C), in grassetto in tabella con la sua fascia 10–90 %. Lo scarto che il modello dichiara (gennaio +1,6 °C e +5 mm; febbraio +1,3 °C e +16 mm; marzo +1,5 °C e -6 mm; aprile +1,0 °C e +22 mm; maggio +1,3 °C e +49 mm; giugno +0,2 °C e +39 mm) non va letto come previsione.
+
+Grafici
+
+Grigio: il clima. Blu: la previsione. Cerchio vuoto: il modello nei mesi in cui non ha valore dimostrato.
+
+Settimane
+
+settimana | temperatura media(fascia 10–90 %) | clima | più calda del normale | pioggia mm(fascia 10–90 %) | clima mm | 
+28/12–03/01 | 4,1° (2,9…5,2) | 2,1° | 98 % | 15 (2…36) | 4 | 
+04/01–10/01 | 4,8° (2,1…7,0) | 2,0° | 92 % | 10 (1…45) | 3 | 
+11/01–17/01 | 3,9° (1,7…6,5) | 1,7° | 82 % | 9 (0…32) | 3 | 
+18/01–24/01 | 3,4° (-0,7…6,1) | 1,6° | 77 % | 6 (0…31) | 3 | 
+25/01–31/01 | 4,0° (0,5…6,3) | 2,1° | 77 % | 8 (0…44) | 9 | 
+
+Mesi
+
+mese | temperatura: stima migliore(fascia 10–90 %) | clima 1991–2020 | pioggia mm: stima migliore(fascia 10–90 %) | 
+dicembre 2026 | 3,7° (2,2…5,1) corretta con il passato | 2,2° | 47 (9…115) | 
+gennaio 2027 | 2,9° (1,2…4,6) clima atteso quest'anno | 1,6° | 54 (11…117) clima | 
+febbraio 2027 | 4,6° (2,1…7,1) clima atteso quest'anno | 3,4° | 56 (14…140) clima | 
+marzo 2027 | 8,6° (6,5…10,7) clima atteso quest'anno | 7,3° | 73 (11…140) clima | 
+aprile 2027 | 12,4° (11,0…13,8) clima atteso quest'anno | 10,7° | 94 (46…212) clima | 
+maggio 2027 | 16,7° (14,8…18,6) clima atteso quest'anno | 15,5° | 120 (39…235) clima | 
+giugno 2027 | 21,2° (19,0…23,4) clima atteso quest'anno | 19,4° | 89 (49…181) clima | 
+
+Com'è andata
+
+periodo concluso | temperatura °C | pioggia mm | 
+settimana 1 (09/11–15/11)emessa il 06/11 | previsto 9,1, clima 7,9, osservato 8,4meglio del clima, dentro la fascia | previsto 21, clima 11, osservato 27meglio del clima, dentro la fascia | 
+settimana 2 (16/11–22/11)emessa il 06/11 | previsto 8,9, clima 6,7, osservato 7,2peggio del clima, dentro la fascia | previsto 18, clima 9, osservato 25meglio del clima, dentro la fascia | 
+settimana 3 (23/11–29/11)emessa il 06/11 | previsto 6,1, clima 4,6, osservato 5,1peggio del clima, dentro la fascia | previsto 22, clima 9, osservato 24meglio del clima, dentro la fascia | 
+settimana 4 (30/11–06/12)emessa il 06/11 | previsto 5,2, clima 3,6, osservato 0,8peggio del clima, fuori dalla fascia | previsto 11, clima 6, osservato 0peggio del clima, dentro la fascia | 
+settimana 5 (07/12–13/12)emessa il 06/11 | previsto 4,0, clima 2,6, osservato 2,1peggio del clima, dentro la fascia | previsto 10, clima 6, osservato 0peggio del clima, dentro la fascia | 
+novembre 2026 (mese 1)emessa il 06/11 | previsto 7,9, clima 6,5, osservato 7,2meglio del clima, dentro la fascia | previsto 94, clima 124, osservato 103meglio del clima, dentro la fascia | 
+
+Metodo, spiegazioni e tutte le tabelle: https://frankx696.github.io/antesigna-meteo/lungo-termine/
+
+Dati gratuiti: ECMWF, il centro europeo di previsione, tramite Open-Meteo; clima dalla rianalisi ERA5.
+https://frankx696.github.io/antesigna-meteo/lungo-termine/
