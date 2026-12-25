@@ -8,20 +8,19 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Meteo">
+<meta name="apple-mobile-web-app-title" content="Antesigna Meteo">
 <link rel="apple-touch-icon" href="icona-180.png">
 <link rel="icon" type="image/png" href="icona-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
   html,body{margin:0;background:#000;color:#e6e8eb;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
-  #barra{position:fixed;left:0;right:0;top:0;z-index:50;background:rgba(0,0,0,.92);border-bottom:1px solid #262a30;padding:calc(env(safe-area-inset-top) + 6px) 10px 6px 10px;display:flex;align-items:center;gap:8px}
+  #barra{position:fixed;left:0;right:0;top:0;z-index:50;background:rgba(0,0,0,.92);border-bottom:1px solid #262a30;padding:calc(env(safe-area-inset-top) + 11px) calc(env(safe-area-inset-right) + 62px) 6px 10px;display:flex;align-items:center;gap:8px}
   #barra button{appearance:none;-webkit-appearance:none;border:1px solid #262a30;background:#15181d;color:#9cc9ff;font:600 17px/1 inherit;min-width:44px;height:40px;border-radius:10px;padding:0 10px}
   #barra button:disabled{color:#4a5560}
-  #barra button#agg{background:#13263a;border-color:#1f3a57;color:#fff;font-size:19px}
   #stato{flex:1;min-width:0;font-size:12px;line-height:1.3;color:#8b949e;text-align:center;overflow:hidden}
   #stato b{display:block;color:#fff;font-size:13px;white-space:nowrap}
   #quando{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  #contenuto{padding-top:calc(env(safe-area-inset-top) + 54px);padding-bottom:env(safe-area-inset-bottom);min-height:100vh}
+  #contenuto{padding-top:calc(env(safe-area-inset-top) + 59px);padding-bottom:env(safe-area-inset-bottom);min-height:100vh}
   #avviso{display:none;margin:10px 16px 0 16px;padding:10px 12px;border-radius:10px;background:#3a2a12;color:#ffd166;font-size:13px;line-height:1.4}
   summary::-webkit-details-marker{display:none}
   #domande{padding:6px 16px calc(env(safe-area-inset-bottom) + 40px) 16px;font-size:15px;line-height:1.5}
@@ -53,16 +52,25 @@
   #domande svg{display:block;width:100%;height:auto}
   #domande .dq-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:#aeb6c0;margin-top:2px}
   #domande .dq-leg i{display:inline-block;vertical-align:middle;margin-right:5px}
-  .gira{display:inline-block;animation:g 0.8s linear infinite}@keyframes g{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
+<!-- Pulsante di ricarica comune ad Antesigna (giornale, meteo, microclima): stesso aspetto e stesso punto nelle tre pagine; il tocco e' gestito piu' sotto -->
+<style>
+#ant-ricarica{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:calc(env(safe-area-inset-right,0px) + 12px);z-index:2147483000;width:42px;height:42px;border-radius:50%;border:1px solid #2f6fb0;background:rgba(10,12,16,.72);color:#5b9be0;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 8px rgba(0,0,0,.45);-webkit-tap-highlight-color:transparent}
+#ant-ricarica:hover{background:#2f6fb0;color:#fff}
+#ant-ricarica.gira svg{animation:ant-gira .8s linear infinite}
+@keyframes ant-gira{to{transform:rotate(360deg)}}
+@media print{#ant-ricarica{display:none}}
+</style>
+<button id="ant-ricarica" type="button" aria-label="Ricarica la pagina" title="Ricarica">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><polyline points="20 4 20 10 14 10"/></svg>
+</button>
 <div id="barra">
   <button id="ind" aria-label="Indietro">‹</button>
   <button id="ava" aria-label="Avanti">›</button>
   <div id="stato"><b>Antesigna Meteo</b><span id="quando">carico…</span></div>
   <button id="inv" aria-label="Invia a un amico">↗</button>
-  <button id="agg" aria-label="Aggiorna"><span id="frec">↻</span></button>
 </div>
 <div id="contenuto"><div id="avviso"></div><div id="vecchia" role="status"></div><div id="pagina"></div>
 <div id="domande">
@@ -132,7 +140,7 @@
     opz = opz || {};
     var c = leggi(v);
     if(c && !opz.silenzioso && opz.subito !== false){ vista = v; mostra(v, c, opz.ancora); }
-    $("frec").className = "gira";
+    $("ant-ricarica").classList.add("gira");
     return Promise.all([prendi("dati/" + v + ".html", "text"), prendi("dati/stato.json", "json"),
                         prendi(TESTI, "json").then(function(a){ return a && a[0] && a[0].content ? a[0].content.rendered : ""; }).catch(function(){ return (c && c.testi) || ""; })])
       .then(function(ris){
@@ -144,9 +152,9 @@
       })
       .catch(function(e){
         var a = $("avviso"); a.style.display = "block";
-        a.textContent = c ? "Non riesco a collegarmi adesso: questa è l'ultima previsione che avevo scaricato (" + giorno(c.mod) + " alle " + ora(c.mod) + "). Tocca Aggiorna per riprovare." : "Non riesco a scaricare la previsione (" + e.message + "). Controlla la connessione e tocca Aggiorna.";
+        a.textContent = c ? "Non riesco a collegarmi adesso: questa è l'ultima previsione che avevo scaricato (" + giorno(c.mod) + " alle " + ora(c.mod) + "). Tocca il pulsante di ricarica in alto a destra per riprovare." : "Non riesco a scaricare la previsione (" + e.message + "). Controlla la connessione e tocca il pulsante di ricarica in alto a destra.";
       })
-      .then(function(){ $("frec").className = ""; });
+      .then(function(){ $("ant-ricarica").classList.remove("gira"); });
   }
 
   function vai(v, ancora, daCronologia){
@@ -180,10 +188,14 @@
     if(navigator.share){ navigator.share({title: "Antesigna Meteo", text: t, url: u}).catch(function(){}); }
     else { location.href = "mailto:?subject=" + encodeURIComponent("Meteo Via Fasella") + "&body=" + encodeURIComponent(t + " " + u); }
   });
-  $("agg").addEventListener("click", function(){ carica(vista, {subito: false}); });
+  // ricarica tutta la pagina; senza rete (o con una domanda scritta a meta') rilegge solo i dati, cosi' non si perde quello che c'e'
+  $("ant-ricarica").addEventListener("click", function(){
+    if(navigator.onLine === false || ($("dq-testo") && $("dq-testo").value)){ carica(vista, {subito: false}); return; }
+    this.classList.add("gira"); location.reload();
+  });
 
   // l'iPhone tiene in memoria anche per giorni la versione vecchia dell'applicazione: se in linea ce n'e' una nuova la si ricarica (una volta sola)
-  var VERSIONE = "2026-12-22";
+  var VERSIONE = "2026-12-25";
   function seNuova(){
     if(document.visibilityState !== "visible") return;
     fetch("versione.txt?_=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.ok ? r.text() : ""; }).then(function(t){
@@ -457,7 +469,5 @@
   }catch(e){}
 })();
 </script>
-<!-- Scheda Microclima (privata e cifrata): il collegamento compare solo sui dispositivi dove è già stata inserita la frase segreta in microclima/ -->
-<script>(function(){try{if(!localStorage.getItem('mc_frase'))return}catch(e){return}var a=document.createElement('a');a.href='microclima/';a.textContent='Microclima di casa';a.style.cssText='position:fixed;right:12px;bottom:12px;padding:10px 14px;border-radius:20px;background:#1f6feb;color:#fff;font:600 14px -apple-system,system-ui,sans-serif;text-decoration:none;z-index:99';document.body.appendChild(a)})();</script>
 </body>
 </html>
