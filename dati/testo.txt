@@ -1,37 +1,37 @@
-Prima settimana asciutta; minime fra -2° e 0°, massime fra 6° e 11°. La seconda settimana ha una probabilità media di reggere del 67 %: discretamente affidabile.
+Prima settimana asciutta; minime fra -3° e 0°, massime fra 6° e 11°. La seconda settimana ha una probabilità media di reggere del 68 %: discretamente affidabile.
 
-Venerdì 01/01: pioggia debole e schiarite, 0°/7°, pioggia 0,6 mm (56 %), sole 6 h · probabilità che regga 66 %
-Sabato 02/01: parz. nuvoloso, -2°/6°, pioggia incerta (57 %), quantità trascurabile, sole 5 h · probabilità che regga 62 %
+Sabato 02/01: nebbia al mattino, poi sole, -1°/6°, pioggia incerta (56 %), quantità trascurabile, sole 6 h · probabilità che regga 65 %
 Domenica 03/01: sereno, 0°/8°, asciutto, sole 8 h · probabilità che regga 74 %
-Lunedì 04/01: sereno, -1°/7°, asciutto, sole 8 h · probabilità che regga 74 %
-Martedì 05/01: sereno, -1°/10°, asciutto, sole 8 h · probabilità che regga 72 %
-Mercoledì 06/01: sereno, -2°/9°, asciutto, sole 8 h · probabilità che regga 76 %
-Giovedì 07/01: sereno, -1°/11°, asciutto, sole 8 h · probabilità che regga 67 %
-Venerdì 08/01: sereno, 0°/8°, asciutto, raffiche fino a 43 km/h, sole 8 h · probabilità che regga 57 %
-Sabato 09/01: sereno, -2°/7°, asciutto, sole 8 h · probabilità che regga 65 %
-Domenica 10/01: nebbia al mattino, poi sole, -3°/4°, asciutto, sole 8 h · probabilità che regga 71 %
-Lunedì 11/01: poco nuvoloso, -2°/4°, asciutto, sole 8 h · probabilità che regga 72 %
-Martedì 12/01: sereno, -2°/6°, asciutto, sole 8 h · probabilità che regga 72 %
-Mercoledì 13/01: nebbia al mattino, poi sole, -2°/6°, asciutto, sole 8 h · probabilità che regga 75 %
-Giovedì 14/01: sereno, -2°/7°, asciutto, sole 8 h · probabilità che regga 70 %
-Venerdì 15/01: nuvoloso, 0°/7°, asciutto, sole 5 h · probabilità che regga 58 %
+Lunedì 04/01: sereno, -3°/6°, asciutto, sole 7 h · probabilità che regga 77 %
+Martedì 05/01: sereno, -2°/8°, asciutto, sole 8 h · probabilità che regga 77 %
+Mercoledì 06/01: sereno, -1°/7°, asciutto, sole 8 h · probabilità che regga 78 %
+Giovedì 07/01: parz. nuvoloso, -1°/6°, asciutto, sole 7 h · probabilità che regga 74 %
+Venerdì 08/01: sereno, -3°/11°, asciutto, raffiche fino a 45 km/h, sole 8 h · probabilità che regga 66 %
+Sabato 09/01: poco nuvoloso, -3°/5°, asciutto, sole 8 h · probabilità che regga 69 %
+Domenica 10/01: sereno, -4°/6°, asciutto, sole 8 h · probabilità che regga 69 %
+Lunedì 11/01: sereno, -3°/7°, asciutto, sole 8 h · probabilità che regga 70 %
+Martedì 12/01: sereno, -1°/6°, asciutto, sole 8 h · probabilità che regga 73 %
+Mercoledì 13/01: sereno, -1°/8°, asciutto, sole 8 h · probabilità che regga 70 %
+Giovedì 14/01: neve debole, -1°/2°, pioggia 0,6 mm (12 %), sole 0 h · probabilità che regga 67 %
+Venerdì 15/01: nebbia al mattino, poi sole, -2°/8°, asciutto, sole 8 h · probabilità che regga 66 %
+Sabato 16/01: pioviggine e schiarite, 1°/6°, pioggia 0,5 mm (0 %), sole 8 h · probabilità che regga 58 %
 
-Gelo (minima della notte, dalle 18 del giorno prima alle 12 del giorno indicato): Venerdì 01/01: minima della notte 0,4° alle 01, 0 ore sotto zero, senza gelo, mattino variabile; Sabato 02/01: minima della notte -1,7° alle 07, 8 ore sotto zero, gelo moderato, mattino coperto; Domenica 03/01: minima della notte 0,6° alle 20, 0 ore sotto zero, senza gelo, mattino variabile; Lunedì 04/01: minima della notte -1,0° alle 06, 6 ore sotto zero, gelo lieve, mattino variabile; Martedì 05/01: minima della notte -0,9° alle 08, 5 ore sotto zero, gelo lieve, mattino variabile; Mercoledì 06/01: minima della notte -1,8° alle 08, 8 ore sotto zero, gelo moderato, mattino variabile; Giovedì 07/01: minima della notte -0,5° alle 07, 3 ore sotto zero, gelo lieve, mattino variabile; Venerdì 08/01: minima della notte 0,1° alle 02, 0 ore sotto zero, senza gelo, mattino variabile; Sabato 09/01: minima della notte -0,3° alle 05, 4 ore sotto zero, gelo lieve, mattino variabile; Domenica 10/01: minima della notte -3,5° alle 05, 13 ore sotto zero, gelo forte, mattino variabile; Lunedì 11/01: minima della notte -2,2° alle 05, 12 ore sotto zero, gelo moderato, mattino variabile; Martedì 12/01: minima della notte -2,1° alle 05, 12 ore sotto zero, gelo moderato, mattino variabile; Mercoledì 13/01: minima della notte -2,7° alle 05, 11 ore sotto zero, gelo forte, mattino variabile; Giovedì 14/01: minima della notte -2,4° alle 05, 12 ore sotto zero, gelo forte, mattino variabile; Venerdì 15/01: minima della notte -0,1° alle 05, 2 ore sotto zero, gelo lieve, mattino variabile. Freddo continuativo: 5 notti di fila sotto −2 °C da dom 10/01 a gio 14/01; 4 notti di fila sotto 0 °C da lun 04/01 a gio 07/01; 7 notti di fila sotto 0 °C da sab 09/01 a ven 15/01. Probabilità di 3 notti di fila sotto −2 °C: 57%, sotto −5 °C: 6%. Sole: nessun periodo di giorni bui consecutivi (probabilità di 3 giorni bui di fila: 0%).
+Gelo (minima della notte, dalle 18 del giorno prima alle 12 del giorno indicato): Sabato 02/01: minima della notte -1,0° alle 06, 6 ore sotto zero, gelo lieve, mattino coperto; Domenica 03/01: minima della notte 0,5° alle 07, 0 ore sotto zero, senza gelo, mattino variabile; Lunedì 04/01: minima della notte -3,0° alle 08, 11 ore sotto zero, gelo forte, mattino variabile; Martedì 05/01: minima della notte -2,1° alle 06, 13 ore sotto zero, gelo forte, mattino variabile; Mercoledì 06/01: minima della notte -1,4° alle 07, 8 ore sotto zero, gelo moderato, mattino variabile; Giovedì 07/01: minima della notte -1,0° alle 06, 9 ore sotto zero, gelo moderato, mattino variabile; Venerdì 08/01: minima della notte -1,7° alle 04, 8 ore sotto zero, gelo moderato, mattino variabile; Sabato 09/01: minima della notte -2,9° alle 05, 8 ore sotto zero, gelo forte, mattino variabile; Domenica 10/01: minima della notte -3,8° alle 05, 15 ore sotto zero, gelo forte, mattino variabile; Lunedì 11/01: minima della notte -3,2° alle 05, 15 ore sotto zero, gelo forte, mattino variabile; Martedì 12/01: minima della notte -0,3° alle 06, 4 ore sotto zero, gelo lieve, mattino variabile; Mercoledì 13/01: minima della notte -1,8° alle 04, 11 ore sotto zero, gelo moderato, mattino variabile; Giovedì 14/01: minima della notte 0,5° alle 01, 0 ore sotto zero, senza gelo, mattino coperto; Venerdì 15/01: minima della notte -2,1° alle 05, 10 ore sotto zero, gelo moderato, mattino variabile; Sabato 16/01: minima della notte 0,8° alle 22, 0 ore sotto zero, senza gelo, mattino variabile. Freddo continuativo: 2 notti di fila sotto −2 °C da lun 04/01 a mar 05/01; 3 notti di fila sotto −2 °C da sab 09/01 a lun 11/01; 10 notti di fila sotto 0 °C da lun 04/01 a mer 13/01. Probabilità di 3 notti di fila sotto −2 °C: 71%, sotto −5 °C: 12%. Sole: nessun periodo di giorni bui consecutivi (probabilità di 3 giorni bui di fila: 0%).
 
-Rispetto a ieri: minime praticamente invariate, massime praticamente invariate (variazione media delle minime -0,2 °C, delle massime -0,1 °C); parte della variazione delle minime (in media -0,2 °C sui giorni in comune) dipende dal cambio della correzione applicata, non dai modelli; parte della variazione delle massime (in media -0,5 °C sui giorni in comune) dipende dal cambio della correzione applicata, non dai modelli; pioggia complessiva quasi uguale (-0,5 mm sui giorni in comune); rischio di gelo in aumento (variazione più grande +62 punti percentuali); affidabilità media in aumento (variazione media +3,2 punti percentuali).
+Rispetto a ieri: minime in lieve calo, massime in lieve calo (variazione media delle minime -0,4 °C, delle massime -0,4 °C); parte della variazione delle minime (in media -0,2 °C sui giorni in comune) dipende dal cambio della correzione applicata, non dai modelli; parte della variazione delle massime (in media +0,5 °C sui giorni in comune) dipende dal cambio della correzione applicata, non dai modelli; pioggia complessiva quasi uguale (+0,6 mm sui giorni in comune); rischio di gelo in aumento (variazione più grande +49 punti percentuali); affidabilità media in aumento (variazione media +2,1 punti percentuali).
 
-Clima: Prima settimana: minime più calde di 0,4 °C e massime più calde di 0,7 °C rispetto alla media 2016–2025 dello stesso periodo; pioggia prevista 1 mm contro 2 mm, valore mediano degli ultimi dieci anni nella stessa settimana. Dall'ottavo al 15° giorno: minime più calde di 0,5 °C, massime più fredde di 1,5 °C; pioggia prevista 0 mm contro 3 mm, valore mediano degli ultimi dieci anni negli stessi 8 giorni. In questo periodo dell'anno, negli ultimi dieci anni, la minima è scesa sotto zero nel 79% delle notti.
+Clima: Prima settimana: minime più fredde di 0,2 °C e massime più fredde di 0,5 °C rispetto alla media 2016–2025 dello stesso periodo; pioggia prevista 0 mm contro 5 mm, valore mediano degli ultimi dieci anni nella stessa settimana. Dall'ottavo al 15° giorno: minime più calde di 0,5 °C, massime più fredde di 1,4 °C; pioggia prevista 1 mm contro 0 mm, valore mediano degli ultimi dieci anni negli stessi 8 giorni. In questo periodo dell'anno, negli ultimi dieci anni, la minima è scesa sotto zero nel 80% delle notti.
 
-Oltre i 15 giorni (modello esteso ECMWF): settimana 18/01–24/01 più calda del normale (+2,4 °C); settimana 25/01–31/01 più calda del normale (+2,1 °C); settimana 01/02–07/02 più calda del normale (+1,9 °C); settimana 08/02–14/02 più calda del normale (+1,6 °C)
+Oltre i 15 giorni (modello esteso ECMWF): settimana 18/01–24/01 più calda del normale (+2,4 °C); settimana 25/01–31/01 più calda del normale (+1,8 °C); settimana 01/02–07/02 più calda del normale (+1,4 °C); settimana 08/02–14/02 più calda del normale (+1,5 °C)
 
 Da tenere d'occhio:
-Venerdì 01/01: minima 0° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Sabato 02/01: minima -2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Sabato 02/01: minima -1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
 Domenica 03/01: minima 0° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Lunedì 04/01: minima -1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Martedì 05/01: minima -1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Mercoledì 06/01: minima -2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Lunedì 04/01: minima -3° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Martedì 05/01: minima -2° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Mercoledì 06/01: minima -1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
 Giovedì 07/01: minima -1° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
-Gelo da sabato 09/01 a venerdì 15/01: 7 notti di fila sotto zero, di cui 5 sotto −2 °C da domenica 10/01 a giovedì 14/01; la più fredda è la notte fra sabato 09/01 e domenica 10/01, minima della notte -3,5°; probabilità (51 scenari ECMWF) di almeno 3 notti di fila sotto −2 °C entro i 15 giorni: 57 % — seconda settimana: affidabilità media 67 %
+Venerdì 08/01: minima -3° — possibile brina/gelata nelle zone basse (in collina qualche grado in più)
+Gelo da lunedì 04/01 a mercoledì 13/01: 10 notti di fila sotto zero, di cui 2 sotto −2 °C da lunedì 04/01 a martedì 05/01, di cui 3 sotto −2 °C da sabato 09/01 a lunedì 11/01; la più fredda è la notte fra sabato 09/01 e domenica 10/01, minima della notte -3,8°; probabilità (51 scenari ECMWF) di almeno 3 notti di fila sotto −2 °C entro i 15 giorni: 71 % — seconda settimana: affidabilità media 68 %
 
-Com'è andata — Previsione emessa venerdì 25/12/2026, verificata su 6 giorni: minime: errore medio assoluto 1,2 °C, bias +0,7 °C (troppo calde), entro ±2 °C in 6 giorni su 6 (100 %); massime: errore medio assoluto 2,0 °C, bias -1,5 °C (troppo fredde), entro ±2 °C in 5 giorni su 6 (83 %); pioggia sì/no indovinata in 6 giorni su 6 (100 %). Affidabilità dichiarata in media 77 %; è andata bene (minima e massima entro ±2 °C e pioggia sì/no giusta) in 5 giorni su 6 (83 %).
+Com'è andata — Previsione emessa sabato 26/12/2026, verificata su 6 giorni: minime: errore medio assoluto 1,2 °C, bias -1,0 °C (troppo fredde), entro ±2 °C in 5 giorni su 6 (83 %); massime: errore medio assoluto 1,7 °C, bias -0,4 °C (troppo fredde), entro ±2 °C in 5 giorni su 6 (83 %); pioggia sì/no indovinata in 6 giorni su 6 (100 %). Affidabilità dichiarata in media 75 %; è andata bene (minima e massima entro ±2 °C e pioggia sì/no giusta) in 4 giorni su 6 (67 %).
